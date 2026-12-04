@@ -50,6 +50,13 @@ Nenhuma biblioteca de paralelismo é usada: o escalonador das threads é impleme
 
 ---
 
+## Executável pronto (Linux)
+
+Sem compilar: `cd executavel-linux && ./rodar.sh` (50 clientes) ou `./rodar.sh 0 1000` (infinito, "s" encerra). 
+Detalhes em [`executavel-linux/LEIAME.md`](executavel-linux/LEIAME.md).
+
+---
+
 ## Como compilar e executar
 
 Requisitos: Linux (ou WSL), `gcc` e `make`.

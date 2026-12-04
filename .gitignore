@@ -15,3 +15,7 @@ pids_atendidos.txt
 .DS_Store
 .vscode/
 .idea/
+
+# executável pronto para Linux (versionado de propósito)
+!executavel-linux/sistema_atendimento
+!executavel-linux/cliente
